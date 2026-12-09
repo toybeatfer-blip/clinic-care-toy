@@ -1,6 +1,6 @@
 {
   "superAdmin": "Fernando01",
-  "updatedAt": "2026-12-09T05:52:05.238Z",
+  "updatedAt": "2026-12-09T05:52:07.530Z",
   "adminContact": {
     "adminName": "Fernando (Super Administrador)",
     "phoneWhatsApp": "+52 474 1539891",
@@ -34,7 +34,127 @@
     }
   ],
   "deletedClinicIds": [],
-  "clinicRecords": {},
+  "clinicRecords": {
+    "clinic_seed_central_01": [
+      {
+        "id": "2da0c5bf-2aa2-4052-8baa-e8bd1a548cca",
+        "ticketFolio": "",
+        "createdAt": "2026-12-09T05:52:04.644Z",
+        "updatedAt": "2026-12-09T05:52:07.072Z",
+        "activeModule": "modulo1",
+        "identification": {
+          "nombres": "",
+          "apellidoPaterno": "",
+          "apellidoMaterno": "",
+          "fechaNacimiento": "",
+          "edad": "",
+          "sexo": "Masculino",
+          "estadoNacimiento": "",
+          "nacionalidad": "Mexicana",
+          "curp": "",
+          "rfc": "",
+          "codigoPostal": "",
+          "estado": "",
+          "municipio": "",
+          "localidad": "",
+          "colonia": "",
+          "calle": "",
+          "numeroExt": "",
+          "numeroInt": "",
+          "telefonoCelular": "",
+          "correoElectronico": "",
+          "antecedentesHeredofamiliares": "",
+          "antecedentesPersonalesPatologicos": "",
+          "farmacodependencias": "",
+          "tabaquismo": "",
+          "alcoholismo": "",
+          "alergias": "",
+          "inmunizaciones": ""
+        },
+        "historyCheckup": {
+          "padecimientoActual": "",
+          "interrogatorioAparatos": "",
+          "vitalSigns": {
+            "temp": "",
+            "taSistolica": "",
+            "taDiastolica": "",
+            "taPediatricaBadge": "",
+            "fc": "",
+            "fr": "",
+            "satO2": "",
+            "peso": "",
+            "talla": "",
+            "imc": "",
+            "glucosa": ""
+          },
+          "physicalExam": {
+            "habitusExterior": "",
+            "cabezaCuello": "",
+            "torax": "",
+            "abdomen": "",
+            "miembros": "",
+            "genitales": "Diferido"
+          },
+          "estudiosDiagnostico": {
+            "laboratorios": "",
+            "rayosX": "",
+            "ultrasonido": "",
+            "tomografiaTac": "",
+            "otrosEstudios": "",
+            "interpretacionHallazgos": ""
+          },
+          "diagnosticoCie10": "",
+          "diagnosticoSecundario": "",
+          "pronostico": "",
+          "indicacionTerapeutica": "",
+          "prescripcion": []
+        },
+        "evolutionNote": {
+          "diagnosticoSeguimiento": "",
+          "evolucionCuadroClinico": "",
+          "exploracionFisicaDirigida": "",
+          "estudiosDiagnostico": {
+            "laboratorios": "",
+            "rayosX": "",
+            "ultrasonido": "",
+            "tomografiaTac": "",
+            "otrosEstudios": "",
+            "interpretacionHallazgos": ""
+          },
+          "diagnosticoActualizado": "",
+          "planTerapeutico": "",
+          "vitalSigns": {
+            "temp": "",
+            "taSistolica": "",
+            "taDiastolica": "",
+            "taPediatricaBadge": "",
+            "fc": "",
+            "fr": "",
+            "satO2": "",
+            "peso": "",
+            "talla": "",
+            "imc": "",
+            "glucosa": ""
+          }
+        },
+        "procedure": {
+          "procedimientoRealizado": "",
+          "tipoProcedimiento": "Inyección Intramuscular",
+          "observacionesObligatorias": "",
+          "farmacoAdministrado": "",
+          "presentacionDosis": "",
+          "zonaAplicacion": "",
+          "leyendaTestigos": "Se cuenta con firma de consentimiento informado por paciente y testigo"
+        },
+        "clinicalImages": [],
+        "appointmentInfo": {
+          "nextDate": "",
+          "nextTime": "",
+          "notes": ""
+        }
+      }
+    ]
+  },
   "clinicSettings": {
     "clinic_seed_central_01": {
       "doctorName": "Fernando Beltrán",
