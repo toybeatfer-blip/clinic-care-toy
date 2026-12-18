@@ -1,6 +1,6 @@
 {
   "superAdmin": "Fernando01",
-  "updatedAt": "2026-12-18T01:36:37.936Z",
+  "updatedAt": "2026-12-18T01:36:39.580Z",
   "adminContact": {
     "adminName": "Fernando (Super Administrador)",
     "phoneWhatsApp": "+52 474 1539891",
@@ -40,11 +40,11 @@
         "id": "858603b7-411f-4a56-8331-5d21afbb8147",
         "ticketFolio": "",
         "createdAt": "2026-12-18T01:35:25.680Z",
-        "updatedAt": "2026-12-18T01:36:37.432Z",
+        "updatedAt": "2026-12-18T01:36:38.964Z",
         "activeModule": "modulo1",
         "identification": {
           "nombres": "Jorge ",
-          "apellidoPaterno": "",
+          "apellidoPaterno": "cuev",
           "apellidoMaterno": "",
           "fechaNacimiento": "",
           "edad": "",
