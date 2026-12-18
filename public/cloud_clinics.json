@@ -1,6 +1,6 @@
 {
   "superAdmin": "Fernando01",
-  "updatedAt": "2026-12-18T01:37:47.470Z",
+  "updatedAt": "2026-12-18T01:37:49.149Z",
   "adminContact": {
     "adminName": "Fernando (Super Administrador)",
     "phoneWhatsApp": "+52 474 1539891",
@@ -40,7 +40,7 @@
         "id": "858603b7-411f-4a56-8331-5d21afbb8147",
         "ticketFolio": "",
         "createdAt": "2026-12-18T01:35:25.680Z",
-        "updatedAt": "2026-12-18T01:37:46.962Z",
+        "updatedAt": "2026-12-18T01:37:48.732Z",
         "activeModule": "modulo1",
         "identification": {
           "nombres": "Jorge ",
@@ -49,7 +49,7 @@
           "fechaNacimiento": "06/08/1996",
           "edad": "30 años ",
           "sexo": "Masculino",
-          "estadoNacimiento": "Lago de moreno",
+          "estadoNacimiento": "Lago de mo",
           "nacionalidad": "Mexicana",
           "curp": "",
           "rfc": "",
