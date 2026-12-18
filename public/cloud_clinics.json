@@ -1,6 +1,6 @@
 {
   "superAdmin": "Fernando01",
-  "updatedAt": "2026-12-18T02:02:25.592Z",
+  "updatedAt": "2026-12-18T02:02:27.014Z",
   "adminContact": {
     "adminName": "Fernando (Super Administrador)",
     "phoneWhatsApp": "+52 474 1539891",
@@ -31,6 +31,29 @@
       "lastLoginAt": "2026-12-18T01:35:25.677Z",
       "licenseStatus": "active",
       "licenseValidUntil": "Indefinida"
+    },
+    {
+      "id": "858603b7-411f-4a56-8331-5d21afbb8147",
+      "clinicName": "Consultorio Médico",
+      "username": "consultorio_858603",
+      "passwordPlain": "1234",
+      "doctorName": "Médico Responsable",
+      "prefix": "Dr.",
+      "cedulaGeneral": "",
+      "cedulaEspecialidad": "",
+      "especialidad": "Medicina General",
+      "universidad": "",
+      "telefono": "",
+      "correo": "",
+      "direccion": "",
+      "sucursal": "",
+      "logoUrl": "",
+      "primaryColor": "sky",
+      "createdAt": "2026-12-18T02:02:26.670Z",
+      "updatedAt": "2026-12-18T02:02:26.670Z",
+      "lastLoginAt": "2026-12-18T02:02:26.670Z",
+      "licenseStatus": "active",
+      "licenseValidUntil": "Indefinida"
     }
   ],
   "deletedClinicIds": [],
@@ -40,7 +63,7 @@
         "id": "858603b7-411f-4a56-8331-5d21afbb8147",
         "ticketFolio": "",
         "createdAt": "2026-12-18T01:35:25.680Z",
-        "updatedAt": "2026-12-18T02:02:25.127Z",
+        "updatedAt": "2026-12-18T02:02:26.590Z",
         "activeModule": "modulo1",
         "identification": {
           "nombres": "Jorge ",
@@ -169,6 +192,22 @@
       "sucursal": "Matriz Principal",
       "direccionClinica": "Av. Insurgentes Sur 1234, Ciudad de México",
       "telefonoClinica": "55 1234 5678",
+      "logoUrl": "",
+      "primaryColor": "sky"
+    },
+    "858603b7-411f-4a56-8331-5d21afbb8147": {
+      "doctorName": "Médico Responsable",
+      "prefix": "Dr.",
+      "cedulaGeneral": "",
+      "cedulaEspecialidad": "",
+      "especialidad": "Medicina General",
+      "universidad": "",
+      "telefonoContacto": "",
+      "correoContacto": "",
+      "nombreClinica": "Consultorio Médico",
+      "sucursal": "",
+      "direccionClinica": "",
+      "telefonoClinica": "",
       "logoUrl": "",
       "primaryColor": "sky"
     }
