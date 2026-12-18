@@ -1,6 +1,6 @@
 {
   "superAdmin": "Fernando01",
-  "updatedAt": "2026-12-18T01:40:07.935Z",
+  "updatedAt": "2026-12-18T01:40:09.574Z",
   "adminContact": {
     "adminName": "Fernando (Super Administrador)",
     "phoneWhatsApp": "+52 474 1539891",
@@ -40,7 +40,7 @@
         "id": "858603b7-411f-4a56-8331-5d21afbb8147",
         "ticketFolio": "",
         "createdAt": "2026-12-18T01:35:25.680Z",
-        "updatedAt": "2026-12-18T01:40:06.600Z",
+        "updatedAt": "2026-12-18T01:40:08.889Z",
         "activeModule": "modulo1",
         "identification": {
           "nombres": "Jorge ",
